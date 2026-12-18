@@ -1,0 +1,16 @@
+# Du lieu (tai tu Kaggle, khong dua len GitHub)
+data/
+*.zip
+*.csv
+*.parquet
+
+# Jupyter va Python
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.virtual_documents/
+
+# He dieu hanh / editor
+.DS_Store
+Thumbs.db
+.vscode/
